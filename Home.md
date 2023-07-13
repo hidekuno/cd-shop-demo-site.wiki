@@ -11,6 +11,17 @@ create-react-app cd-shop-demo-site
 sudo n 16.20.0
 ```
 
+nodejsの導入手順( MacOS )
+```
+sudo npm install n -g
+sudo n stable
+sudo npm update npm -g
+brew uninstall node
+sudo rm -rf /usr/local/Cellar/node/20.4.0
+sudo n list
+sudo n 16.20.0
+```
+
 eslintの導入手順
 ```
 npm install --save-dev eslint@latest
