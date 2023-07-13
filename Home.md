@@ -10,3 +10,11 @@ sudo npm install -g fs-extra
 create-react-app cd-shop-demo-site
 sudo n 16.20.0
 ```
+
+eslintの導入手順
+```
+npm install --save-dev eslint@latest
+npm install --save-dev eslint-plugin-react
+npm install --save-dev eslint-plugin-jsx-a11y
+npm install --save-dev eslint-plugin-import
+```
