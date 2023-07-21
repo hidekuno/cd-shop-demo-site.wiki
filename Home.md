@@ -4,7 +4,7 @@ sudo apt install nodejs npm -y
 sudo npm install n -g
 sudo n stable
 sudo npm update npm -g
-sudo apt purge nodejs -y
+sudo apt purge nodejs npm -y
 sudo npm install -g create-react-app
 sudo npm install -g fs-extra
 create-react-app cd-shop-demo-site
