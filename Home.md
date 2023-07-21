@@ -1,6 +1,6 @@
 nodejsの導入手順( Ubuntu 20.04.6 LTS)
 ```
-sudo apt install nodejs -y
+sudo apt install nodejs npm -y
 sudo npm install n -g
 sudo n stable
 sudo npm update npm -g
