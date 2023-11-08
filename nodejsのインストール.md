@@ -29,3 +29,10 @@ npm install --save-dev eslint-plugin-react
 npm install --save-dev eslint-plugin-jsx-a11y
 npm install --save-dev eslint-plugin-import
 ```
+
+nodeのバージョン切り替え
+```
+n ls-remote --all|grep ^14
+sudo n install 14.21.3
+sudo n 14.21.3
+```
