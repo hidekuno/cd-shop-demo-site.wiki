@@ -4,6 +4,7 @@ npm install
 npx eslint --version
 npm install jest
 npm install @swc/core @swc/jest
+npm install @swc/cli
 npm install styled-components
 npm install @testing-library/react
 npm install @testing-library/jest-dom
